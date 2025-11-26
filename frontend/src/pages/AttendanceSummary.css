@@ -1,0 +1,120 @@
+.summary-page {
+  min-height: 100vh;
+  padding: var(--spacing-xl) 0;
+  background: var(--bg-secondary);
+}
+
+.charts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: var(--spacing-lg);
+  margin-bottom: var(--spacing-xl);
+}
+
+.chart-card {
+  padding: var(--spacing-xl);
+  background: white;
+}
+
+.students-table-card {
+  overflow-x: auto;
+  background: white;
+}
+
+.table-responsive {
+  overflow-x: auto;
+}
+
+.attendance-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: var(--spacing-md);
+}
+
+.attendance-table thead {
+  background: var(--bg-tertiary);
+  border-bottom: 2px solid var(--border-color);
+}
+
+.attendance-table th {
+  padding: var(--spacing-sm) var(--spacing-md);
+  text-align: left;
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: 0.813rem;
+}
+
+.attendance-table tbody tr {
+  border-bottom: 1px solid var(--border-light);
+  transition: all var(--transition-base);
+}
+
+.attendance-table tbody tr:hover {
+  background: var(--bg-secondary);
+}
+
+.attendance-table td {
+  padding: var(--spacing-sm) var(--spacing-md);
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+
+.student-name-cell {
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.present-cell {
+  color: var(--success);
+  font-weight: 600;
+}
+
+.absent-cell {
+  color: var(--danger);
+  font-weight: 600;
+}
+
+.percentage-cell {
+  display: flex;
+  align-items: center;
+}
+
+.percentage-badge {
+  padding: 0.25rem 0.625rem;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 0.813rem;
+}
+
+.percentage-badge.good {
+  background: #f0fdf4;
+  color: var(--success);
+  border: 1px solid #86efac;
+}
+
+.percentage-badge.average {
+  background: #fef3c7;
+  color: var(--warning);
+  border: 1px solid #fde68a;
+}
+
+.percentage-badge.poor {
+  background: #fef2f2;
+  color: var(--danger);
+  border: 1px solid #fecaca;
+}
+
+@media (max-width: 768px) {
+  .charts-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .attendance-table {
+    font-size: 0.813rem;
+  }
+
+  .attendance-table th,
+  .attendance-table td {
+    padding: var(--spacing-xs) var(--spacing-sm);
+  }
+}

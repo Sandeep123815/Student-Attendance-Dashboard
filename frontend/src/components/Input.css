@@ -1,0 +1,17 @@
+.input-wrapper {
+  position: relative;
+}
+
+.input-icon {
+  position: absolute;
+  left: var(--spacing-md);
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+  pointer-events: none;
+  font-size: 1rem;
+}
+
+.input-field.with-icon {
+  padding-left: calc(var(--spacing-md) * 2.5);
+}
